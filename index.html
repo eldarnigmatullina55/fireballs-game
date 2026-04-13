@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Пиксельный платформер · Дуэль магов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="900" height="500"></canvas>
+        
+        <div class="status-bar">
+            <div class="hp-bar">
+                <span class="player-tag">🟦 P1</span>
+                <div class="hp-fill" id="p1Hearts"></div>
+            </div>
+            <div class="vs-icon">⚔️</div>
+            <div class="hp-bar">
+                <span class="player-tag">🟥 P2</span>
+                <div class="hp-fill" id="p2Hearts"></div>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <div class="ctrl-card">
+                <span class="key">A / D</span> — бег<br>
+                <span class="key">W</span> — прыжок<br>
+                <span class="key">F</span> — огненный шар
+            </div>
+            <div class="ctrl-card">
+                <span class="key">← / →</span> — бег<br>
+                <span class="key">↑</span> — прыжок<br>
+                <span class="key">.</span> — огненный шар
+            </div>
+        </div>
+        <button id="resetButton" class="reset-btn">↻ НОВАЯ БИТВА</button>
+        <div class="hint">🔥 Стрельба — в сторону взгляда 🔥</div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
